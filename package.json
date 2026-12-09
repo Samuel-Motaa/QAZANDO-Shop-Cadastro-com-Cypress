@@ -1,0 +1,13 @@
+{
+  "name": "qazando-shop-cadastro-cypress",
+  "version": "1.0.0",
+  "description": "QAZANDO Shop — Automação de Cadastro com Cypress",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "test": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^13.15.0"
+  }
+}
